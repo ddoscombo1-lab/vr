@@ -6,7 +6,7 @@ export const config = {
 };
 
 export default async function handler(request) {
-  const API_URL = "https://player-backend.restream.io/public/videos/4f71cc555c994494b193a6da77542d72?instant=true";
+  const API_URL = "https://player-backend.restream.io/public/videos/20e758359ddc43c5a4cd9c2eca7a8763?instant=true";
 
   try {
     // 2. Fetch the fresh token from Restream
